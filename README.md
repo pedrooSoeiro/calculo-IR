@@ -42,4 +42,4 @@ O diferencial deste script é a lógica de **condicionais decrescentes**, que ga
 ---
 
 ### ✒️ Desenvolvido por:
-[Seu Nome/Github]
+[Pedro Antônio]
